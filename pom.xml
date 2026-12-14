@@ -160,7 +160,7 @@
                                     <version>[${maven.compiler.release},)</version>
                                 </requireJavaVersion>
                                 <requireMavenVersion>
-                                    <version>3.8.9</version>
+                                    <version>3.9.16</version>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
